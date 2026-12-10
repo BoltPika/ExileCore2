@@ -1,0 +1,23 @@
+2026-12-10 23:14:16.160 +08:00 [INF] =============== Start ExileCore2 at 2026/12/10 23:14:16 ===============
+2026-12-10 23:14:16.775 +08:00 [INF] PerfTimer =-> Load manual fonts (0.7771 ms) Thread #[2]
+2026-12-10 23:14:16.775 +08:00 [INF] PerfTimer =-> DX11 Load (1.7675 ms) Thread #[2]
+2026-12-10 23:14:17.066 +08:00 [INF] ExileCore2 Loaded in 1008.1412 ms.
+2026-12-10 23:14:17.083 +08:00 [INF] Game not found
+2026-12-10 23:14:17.293 +08:00 [INF] Starting update check
+2026-12-10 23:14:17.523 +08:00 [INF] Local update state computed
+2026-12-10 23:14:17.712 +08:00 [INF] Update check: sending local state for 148 files
+2026-12-10 23:14:18.718 +08:00 [INF] Update check: available=False version= files=0 bytes=0 id=0
+2026-12-10 23:14:19.090 +08:00 [INF] Game not found
+2026-12-10 23:14:20.542 +08:00 [INF] =============== Close ExileCore2 at 2026/12/10 23:14:20 ===============
+2026-12-10 23:14:21.984 +08:00 [INF] =============== Start ExileCore2 at 2026/12/10 23:14:21 ===============
+2026-12-10 23:14:22.605 +08:00 [INF] PerfTimer =-> Load manual fonts (0.7854 ms) Thread #[2]
+2026-12-10 23:14:22.605 +08:00 [INF] PerfTimer =-> DX11 Load (1.7833 ms) Thread #[2]
+2026-12-10 23:14:22.842 +08:00 [INF] ExileCore2 Loaded in 930.7846 ms.
+2026-12-10 23:14:22.858 +08:00 [INF] Game not found
+2026-12-10 23:14:23.102 +08:00 [INF] Starting update check
+2026-12-10 23:14:23.333 +08:00 [INF] Local update state computed
+2026-12-10 23:14:23.518 +08:00 [INF] Update check: sending local state for 148 files
+2026-12-10 23:14:24.526 +08:00 [INF] Update check: available=False version= files=0 bytes=0 id=0
+2026-12-10 23:14:24.866 +08:00 [INF] Game not found
+2026-12-10 23:14:26.887 +08:00 [INF] Game not found
+2026-12-10 23:14:27.338 +08:00 [INF] =============== Close ExileCore2 at 2026/12/10 23:14:27 ===============
