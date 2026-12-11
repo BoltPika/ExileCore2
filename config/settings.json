@@ -26,6 +26,14 @@
       "Win": false
     }
   },
+  "SettingsSearchHotkey": {
+    "ValueV2": {
+      "ControllerKey": "None",
+      "ControllerModifierKey": "None",
+      "Key": "F, Shift, Control",
+      "Win": false
+    }
+  },
   "PauseAllPluginsHotkey": {
     "ValueV2": {
       "ControllerKey": "None",
@@ -154,6 +162,10 @@
       "CategoriesSettings": {
         "Plugins": {}
       }
+    },
+    "FavoriteSettings": {
+      "Content": [],
+      "Count": 0
     }
   },
   "PerformanceSettings": {
@@ -287,22 +299,16 @@
         {
           "Font": {
             "Value": "unifont"
-          },
-          "Sizes": {
-            "Content": [
-              {
-                "Value": 16
-              }
-            ]
           }
         }
-      ]
+      ],
+      "Count": 1
     },
     "MainFont": {
-      "Value": "unifont:16"
+      "Value": "unifont"
     },
-    "FontGlyphRange": {
-      "Value": "Cyrillic"
+    "FontSize": {
+      "Value": 16
     },
     "ApplySelectedFontGlobally": {
       "Value": true,

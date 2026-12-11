@@ -295,6 +295,5 @@
     "Y": 8.0
   },
   "Alpha": 1.0,
-  "AntiAliasedFill": true,
-  "CurveTessellationTolerance": 1.0
+  "AntiAliasedFill": true
 }

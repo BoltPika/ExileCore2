@@ -1,0 +1,123 @@
+{
+  "ToggleWindowState": false,
+  "ToggleWindowKey": {
+    "ValueV2": {
+      "ControllerKey": "None",
+      "ControllerModifierKey": "None",
+      "Key": "NumPad9",
+      "Win": false
+    }
+  },
+  "DebugUIHoverItemKey": {
+    "ValueV2": {
+      "ControllerKey": "None",
+      "ControllerModifierKey": "None",
+      "Key": "NumPad5",
+      "Win": false
+    }
+  },
+  "SaveHoveredDevTreeNodeKey": {
+    "ValueV2": {
+      "ControllerKey": "None",
+      "ControllerModifierKey": "None",
+      "Key": "NumPad8",
+      "Win": false
+    }
+  },
+  "NearestEntitiesRange": {
+    "Value": 300
+  },
+  "LimitForCollections": {
+    "Value": 500
+  },
+  "FrameColor": "ffff00ff",
+  "ErrorColor": "ff0000ff",
+  "HideAddresses": {
+    "Value": false,
+    "AttachedHotkey": {
+      "ValueV2": {
+        "ControllerKey": "None",
+        "ControllerModifierKey": "None",
+        "Key": "None",
+        "Win": false
+      }
+    }
+  },
+  "RegisterInspector": {
+    "Value": true,
+    "AttachedHotkey": {
+      "ValueV2": {
+        "ControllerKey": "None",
+        "ControllerModifierKey": "None",
+        "Key": "None",
+        "Win": false
+      }
+    }
+  },
+  "ShowOldEntityControls": {
+    "Value": false,
+    "AttachedHotkey": {
+      "ValueV2": {
+        "ControllerKey": "None",
+        "ControllerModifierKey": "None",
+        "Key": "None",
+        "Win": false
+      }
+    }
+  },
+  "ShowObsoleteIndicator": {
+    "Value": true,
+    "AttachedHotkey": {
+      "ValueV2": {
+        "ControllerKey": "None",
+        "ControllerModifierKey": "None",
+        "Key": "None",
+        "Win": false
+      }
+    }
+  },
+  "PinDisplay": {
+    "Colors": {
+      "PinBottom": "ffffffff",
+      "PinStalk": "ffffffff",
+      "PinHovered": "008000ff",
+      "PinEntityInvalid": "ff0000ff"
+    },
+    "PinSizes": {
+      "PinHoveredExpansionFactor": {
+        "Value": 2.0
+      },
+      "PinBottom": {
+        "Value": 4.0
+      },
+      "PinStalk": {
+        "Value": 100.0
+      },
+      "PinTopScale": {
+        "Value": 1.0
+      }
+    }
+  },
+  "Enable": {
+    "Value": false,
+    "AttachedHotkey": {
+      "ValueV2": {
+        "ControllerKey": "None",
+        "ControllerModifierKey": "None",
+        "Key": "None",
+        "Win": false
+      }
+    }
+  },
+  "ExclusionSettings": {
+    "Exclusions": null
+  },
+  "CustomExpressions": {
+    "Content": [],
+    "Count": 0
+  },
+  "CustomObjectRepresentations": {
+    "Content": [],
+    "Count": 0
+  }
+}

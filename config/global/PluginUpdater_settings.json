@@ -1,0 +1,17 @@
+{
+  "Enable": {
+    "Value": true,
+    "AttachedHotkey": {
+      "ValueV2": {
+        "ControllerKey": "None",
+        "ControllerModifierKey": "None",
+        "Key": "None",
+        "Win": false
+      }
+    }
+  },
+  "CheckUpdatesOnStartup": false,
+  "AutoCheckUpdates": false,
+  "WrapLogMessages": true,
+  "UpdateCheckIntervalMinutes": 60
+}
