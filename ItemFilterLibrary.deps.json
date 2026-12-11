@@ -404,6 +404,18 @@
           }
         }
       },
+      "Vortice.Direct2D1/3.8.3": {
+        "dependencies": {
+          "SharpGen.Runtime": "2.4.2-beta",
+          "Vortice.DXGI": "3.8.3"
+        },
+        "runtime": {
+          "lib/net10.0/Vortice.Direct2D1.dll": {
+            "assemblyVersion": "3.8.3.0",
+            "fileVersion": "3.8.3.0"
+          }
+        }
+      },
       "Vortice.Direct3D11/3.8.3": {
         "dependencies": {
           "SharpGen.Runtime": "2.4.2-beta",
@@ -411,6 +423,20 @@
         },
         "runtime": {
           "lib/net10.0/Vortice.Direct3D11.dll": {
+            "assemblyVersion": "3.8.3.0",
+            "fileVersion": "3.8.3.0"
+          }
+        }
+      },
+      "Vortice.DirectComposition/3.8.3": {
+        "dependencies": {
+          "SharpGen.Runtime": "2.4.2-beta",
+          "Vortice.DXGI": "3.8.3",
+          "Vortice.Direct2D1": "3.8.3",
+          "Vortice.DirectX": "3.8.3"
+        },
+        "runtime": {
+          "lib/net10.0/Vortice.DirectComposition.dll": {
             "assemblyVersion": "3.8.3.0",
             "fileVersion": "3.8.3.0"
           }
@@ -457,7 +483,8 @@
           "Vanara.PInvoke.Kernel32": "5.0.7",
           "Vanara.PInvoke.User32": "5.0.7",
           "Vortice.D3DCompiler": "3.8.3",
-          "Vortice.Direct3D11": "3.8.3"
+          "Vortice.Direct3D11": "3.8.3",
+          "Vortice.DirectComposition": "3.8.3"
         },
         "runtime": {
           "ClickableTransparentOverlay.dll": {
@@ -784,12 +811,26 @@
       "path": "vortice.d3dcompiler/3.8.3",
       "hashPath": "vortice.d3dcompiler.3.8.3.nupkg.sha512"
     },
+    "Vortice.Direct2D1/3.8.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SDHEmNUT3A4P8yj+g7q3AnRZ9fvqOOe/EoWjsgkHlQ3C9Tkc51rTeZXC9bQPySli+/lFTui8vMs9tpWZqf+AwQ==",
+      "path": "vortice.direct2d1/3.8.3",
+      "hashPath": "vortice.direct2d1.3.8.3.nupkg.sha512"
+    },
     "Vortice.Direct3D11/3.8.3": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-JgFUswu2mgrSwcd0KRF2AnfeE5VbMEgcicmxPD1g2yXyomPIHbnX3wldBNHPOzzD0URC1WJ/pO1ymfi3imZwvg==",
       "path": "vortice.direct3d11/3.8.3",
       "hashPath": "vortice.direct3d11.3.8.3.nupkg.sha512"
+    },
+    "Vortice.DirectComposition/3.8.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2/QD9K9UC7z/2FgK8/gVyySfMppwOz006+9eMtrcEbsTwYNxBxJGCeY09oM8Mr7CLOVY581sg89lIES+2URd6A==",
+      "path": "vortice.directcomposition/3.8.3",
+      "hashPath": "vortice.directcomposition.3.8.3.nupkg.sha512"
     },
     "Vortice.DirectX/3.8.3": {
       "type": "package",

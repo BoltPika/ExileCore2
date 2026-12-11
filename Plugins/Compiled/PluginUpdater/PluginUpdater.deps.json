@@ -180,14 +180,6 @@
           }
         }
       },
-      "Vanara.PInvoke.DwmApi/5.0.7.0": {
-        "runtime": {
-          "Vanara.PInvoke.DwmApi.dll": {
-            "assemblyVersion": "5.0.7.0",
-            "fileVersion": "5.0.7.0"
-          }
-        }
-      },
       "ProcessMemoryUtilities/1.3.4.0": {
         "runtime": {
           "ProcessMemoryUtilities.dll": {
@@ -268,11 +260,11 @@
           }
         }
       },
-      "Vortice.Direct3D11/3.8.3.0": {
+      "Vortice.Mathematics/2.1.0.0": {
         "runtime": {
-          "Vortice.Direct3D11.dll": {
-            "assemblyVersion": "3.8.3.0",
-            "fileVersion": "3.8.3.0"
+          "Vortice.Mathematics.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0"
           }
         }
       },
@@ -284,17 +276,25 @@
           }
         }
       },
-      "Vortice.Mathematics/2.1.0.0": {
+      "Vortice.Direct3D11/3.8.3.0": {
         "runtime": {
-          "Vortice.Mathematics.dll": {
-            "assemblyVersion": "2.1.0.0",
-            "fileVersion": "2.1.0.0"
+          "Vortice.Direct3D11.dll": {
+            "assemblyVersion": "3.8.3.0",
+            "fileVersion": "3.8.3.0"
           }
         }
       },
       "Vortice.DXGI/3.8.3.0": {
         "runtime": {
           "Vortice.DXGI.dll": {
+            "assemblyVersion": "3.8.3.0",
+            "fileVersion": "3.8.3.0"
+          }
+        }
+      },
+      "Vortice.DirectComposition/3.8.3.0": {
+        "runtime": {
+          "Vortice.DirectComposition.dll": {
             "assemblyVersion": "3.8.3.0",
             "fileVersion": "3.8.3.0"
           }
@@ -337,6 +337,14 @@
           "SharpGen.Runtime.COM.dll": {
             "assemblyVersion": "2.4.2.0",
             "fileVersion": "2.4.2.0"
+          }
+        }
+      },
+      "Vortice.Direct2D1/3.8.3.0": {
+        "runtime": {
+          "Vortice.Direct2D1.dll": {
+            "assemblyVersion": "3.8.3.0",
+            "fileVersion": "3.8.3.0"
           }
         }
       }
@@ -454,11 +462,6 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Vanara.PInvoke.DwmApi/5.0.7.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
-    },
     "ProcessMemoryUtilities/1.3.4.0": {
       "type": "reference",
       "serviceable": false,
@@ -509,7 +512,7 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Vortice.Direct3D11/3.8.3.0": {
+    "Vortice.Mathematics/2.1.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -519,12 +522,17 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Vortice.Mathematics/2.1.0.0": {
+    "Vortice.Direct3D11/3.8.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
     },
     "Vortice.DXGI/3.8.3.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Vortice.DirectComposition/3.8.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
@@ -550,6 +558,11 @@
       "sha512": ""
     },
     "SharpGen.Runtime.COM/2.4.2.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Vortice.Direct2D1/3.8.3.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""
