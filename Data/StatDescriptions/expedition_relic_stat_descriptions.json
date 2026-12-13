@@ -1,7 +1,7 @@
 [
   {
     "Stats": [
-      954
+      947
     ],
     "Sections": [
       {
@@ -20,7 +20,7 @@
   },
   {
     "Stats": [
-      9879
+      9687
     ],
     "Sections": [
       {
@@ -51,7 +51,7 @@
   },
   {
     "Stats": [
-      6561
+      6483
     ],
     "Sections": [
       {
@@ -70,7 +70,7 @@
   },
   {
     "Stats": [
-      4795
+      4727
     ],
     "Sections": [
       {
@@ -89,7 +89,7 @@
   },
   {
     "Stats": [
-      5666
+      5592
     ],
     "Sections": [
       {
@@ -108,7 +108,7 @@
   },
   {
     "Stats": [
-      4794
+      4726
     ],
     "Sections": [
       {
@@ -127,7 +127,7 @@
   },
   {
     "Stats": [
-      340
+      339
     ],
     "Sections": [
       {
@@ -146,7 +146,7 @@
   },
   {
     "Stats": [
-      2462
+      2441
     ],
     "Sections": [
       {
@@ -177,7 +177,7 @@
   },
   {
     "Stats": [
-      13554
+      13316
     ],
     "Sections": [
       {
@@ -196,7 +196,7 @@
   },
   {
     "Stats": [
-      13555
+      13317
     ],
     "Sections": [
       {
@@ -215,7 +215,7 @@
   },
   {
     "Stats": [
-      19406
+      19119
     ],
     "Sections": [
       {
@@ -234,7 +234,7 @@
   },
   {
     "Stats": [
-      578
+      577
     ],
     "Sections": [
       {
@@ -265,38 +265,7 @@
   },
   {
     "Stats": [
-      7912
-    ],
-    "Sections": [
-      {
-        "StatRanges": [
-          {
-            "Item1": 1,
-            "Item2": 99
-          }
-        ],
-        "StatConversionTypes": [
-          "NoFunction"
-        ],
-        "String": "Monsters have {0}% chance to Impale Enemies on Hit with [Attack|Attacks]"
-      },
-      {
-        "StatRanges": [
-          {
-            "Item1": 100,
-            "Item2": 2147483647
-          }
-        ],
-        "StatConversionTypes": [
-          "NoFunction"
-        ],
-        "String": "Monsters Impale Enemies on Hit with [Attack|Attacks]"
-      }
-    ]
-  },
-  {
-    "Stats": [
-      6929
+      6851
     ],
     "Sections": [
       {
@@ -391,7 +360,7 @@
   },
   {
     "Stats": [
-      5134
+      5061
     ],
     "Sections": [
       {
@@ -422,7 +391,7 @@
   },
   {
     "Stats": [
-      446,
+      445,
       195
     ],
     "Sections": [
@@ -481,7 +450,7 @@
   },
   {
     "Stats": [
-      652
+      651
     ],
     "Sections": [
       {
@@ -512,7 +481,7 @@
   },
   {
     "Stats": [
-      4273
+      4211
     ],
     "Sections": [
       {
@@ -531,7 +500,7 @@
   },
   {
     "Stats": [
-      468
+      467
     ],
     "Sections": [
       {
@@ -562,7 +531,7 @@
   },
   {
     "Stats": [
-      3979
+      3935
     ],
     "Sections": [
       {
@@ -581,7 +550,7 @@
   },
   {
     "Stats": [
-      4274
+      4212
     ],
     "Sections": [
       {
@@ -600,7 +569,7 @@
   },
   {
     "Stats": [
-      3249
+      3219
     ],
     "Sections": [
       {
@@ -631,7 +600,7 @@
   },
   {
     "Stats": [
-      585
+      584
     ],
     "Sections": [
       {
@@ -650,7 +619,7 @@
   },
   {
     "Stats": [
-      584
+      583
     ],
     "Sections": [
       {
@@ -669,7 +638,7 @@
   },
   {
     "Stats": [
-      586
+      585
     ],
     "Sections": [
       {
@@ -688,9 +657,9 @@
   },
   {
     "Stats": [
-      3484,
-      2312,
-      2622
+      3451,
+      2291,
+      2600
     ],
     "Sections": [
       {
@@ -823,7 +792,7 @@
   },
   {
     "Stats": [
-      576
+      575
     ],
     "Sections": [
       {
@@ -854,7 +823,7 @@
   },
   {
     "Stats": [
-      711
+      710
     ],
     "Sections": [
       {
@@ -873,7 +842,7 @@
   },
   {
     "Stats": [
-      3956
+      3912
     ],
     "Sections": [
       {
@@ -904,7 +873,7 @@
   },
   {
     "Stats": [
-      574
+      573
     ],
     "Sections": [
       {
@@ -935,7 +904,7 @@
   },
   {
     "Stats": [
-      10063
+      9872
     ],
     "Sections": [
       {
@@ -954,7 +923,7 @@
   },
   {
     "Stats": [
-      199
+      200
     ],
     "Sections": [
       {
@@ -985,7 +954,7 @@
   },
   {
     "Stats": [
-      700
+      699
     ],
     "Sections": [
       {
@@ -1004,7 +973,7 @@
   },
   {
     "Stats": [
-      2256
+      2238
     ],
     "Sections": [
       {
@@ -1023,7 +992,7 @@
   },
   {
     "Stats": [
-      3974
+      3930
     ],
     "Sections": [
       {
@@ -1042,7 +1011,7 @@
   },
   {
     "Stats": [
-      4476
+      4412
     ],
     "Sections": [
       {
@@ -1061,7 +1030,7 @@
   },
   {
     "Stats": [
-      18071
+      17767
     ],
     "Sections": [
       {
@@ -1092,7 +1061,7 @@
   },
   {
     "Stats": [
-      17878
+      17572
     ],
     "Sections": [
       {
@@ -1123,7 +1092,7 @@
   },
   {
     "Stats": [
-      200
+      201
     ],
     "Sections": [
       {
@@ -1154,7 +1123,7 @@
   },
   {
     "Stats": [
-      774
+      773
     ],
     "Sections": [
       {
@@ -1173,7 +1142,7 @@
   },
   {
     "Stats": [
-      7934
+      7837
     ],
     "Sections": [
       {
@@ -1204,7 +1173,7 @@
   },
   {
     "Stats": [
-      4504
+      4440
     ],
     "Sections": [
       {
@@ -1223,7 +1192,7 @@
   },
   {
     "Stats": [
-      482
+      481
     ],
     "Sections": [
       {
@@ -1242,7 +1211,7 @@
   },
   {
     "Stats": [
-      1087
+      1078
     ],
     "Sections": [
       {
@@ -1292,7 +1261,7 @@
   },
   {
     "Stats": [
-      4355
+      4291
     ],
     "Sections": [
       {
@@ -1404,7 +1373,7 @@
   },
   {
     "Stats": [
-      214
+      215
     ],
     "Sections": [
       {
@@ -1435,7 +1404,7 @@
   },
   {
     "Stats": [
-      799
+      798
     ],
     "Sections": [
       {
@@ -1466,7 +1435,7 @@
   },
   {
     "Stats": [
-      2486
+      2465
     ],
     "Sections": [
       {
@@ -1485,7 +1454,7 @@
   },
   {
     "Stats": [
-      17758
+      17452
     ],
     "Sections": [
       {
@@ -1504,7 +1473,7 @@
   },
   {
     "Stats": [
-      17756
+      17450
     ],
     "Sections": [
       {
@@ -1523,7 +1492,7 @@
   },
   {
     "Stats": [
-      17755
+      17449
     ],
     "Sections": [
       {
@@ -1542,7 +1511,7 @@
   },
   {
     "Stats": [
-      17757
+      17451
     ],
     "Sections": [
       {
@@ -1580,7 +1549,7 @@
   },
   {
     "Stats": [
-      732
+      731
     ],
     "Sections": [
       {
@@ -1599,7 +1568,7 @@
   },
   {
     "Stats": [
-      588
+      587
     ],
     "Sections": [
       {
@@ -1618,7 +1587,7 @@
   },
   {
     "Stats": [
-      13553
+      13315
     ],
     "Sections": [
       {
@@ -1637,7 +1606,7 @@
   },
   {
     "Stats": [
-      13552
+      13314
     ],
     "Sections": [
       {
@@ -1656,7 +1625,7 @@
   },
   {
     "Stats": [
-      7170
+      7087
     ],
     "Sections": [
       {
@@ -1675,7 +1644,7 @@
   },
   {
     "Stats": [
-      17879
+      17573
     ],
     "Sections": [
       {
@@ -1706,7 +1675,7 @@
   },
   {
     "Stats": [
-      3419
+      3387
     ],
     "Sections": [
       {
@@ -1768,7 +1737,7 @@
   },
   {
     "Stats": [
-      13271
+      13034
     ],
     "Sections": [
       {
@@ -1799,7 +1768,7 @@
   },
   {
     "Stats": [
-      13557
+      13319
     ],
     "Sections": [
       {
@@ -1830,7 +1799,7 @@
   },
   {
     "Stats": [
-      13559
+      13321
     ],
     "Sections": [
       {
@@ -1861,7 +1830,7 @@
   },
   {
     "Stats": [
-      13584
+      13346
     ],
     "Sections": [
       {
@@ -1892,7 +1861,7 @@
   },
   {
     "Stats": [
-      13622
+      13384
     ],
     "Sections": [
       {
@@ -1923,7 +1892,7 @@
   },
   {
     "Stats": [
-      13626
+      13388
     ],
     "Sections": [
       {
@@ -1954,7 +1923,7 @@
   },
   {
     "Stats": [
-      13620
+      13382
     ],
     "Sections": [
       {
@@ -1985,7 +1954,7 @@
   },
   {
     "Stats": [
-      13580
+      13342
     ],
     "Sections": [
       {
@@ -2016,7 +1985,7 @@
   },
   {
     "Stats": [
-      13628
+      13390
     ],
     "Sections": [
       {
@@ -2047,7 +2016,7 @@
   },
   {
     "Stats": [
-      13582
+      13344
     ],
     "Sections": [
       {
@@ -2078,7 +2047,7 @@
   },
   {
     "Stats": [
-      13579
+      13341
     ],
     "Sections": [
       {
@@ -2109,7 +2078,7 @@
   },
   {
     "Stats": [
-      13621
+      13383
     ],
     "Sections": [
       {
@@ -2140,7 +2109,7 @@
   },
   {
     "Stats": [
-      13623
+      13385
     ],
     "Sections": [
       {
@@ -2171,7 +2140,7 @@
   },
   {
     "Stats": [
-      13609
+      13371
     ],
     "Sections": [
       {
@@ -2202,7 +2171,7 @@
   },
   {
     "Stats": [
-      13578
+      13340
     ],
     "Sections": [
       {
@@ -2233,7 +2202,7 @@
   },
   {
     "Stats": [
-      13586
+      13348
     ],
     "Sections": [
       {
@@ -2264,7 +2233,7 @@
   },
   {
     "Stats": [
-      13619
+      13381
     ],
     "Sections": [
       {
@@ -2295,7 +2264,7 @@
   },
   {
     "Stats": [
-      13629
+      13391
     ],
     "Sections": [
       {
@@ -2326,7 +2295,7 @@
   },
   {
     "Stats": [
-      13581
+      13343
     ],
     "Sections": [
       {
@@ -2357,7 +2326,7 @@
   },
   {
     "Stats": [
-      13607
+      13369
     ],
     "Sections": [
       {
@@ -2388,7 +2357,7 @@
   },
   {
     "Stats": [
-      13625
+      13387
     ],
     "Sections": [
       {
@@ -2419,7 +2388,7 @@
   },
   {
     "Stats": [
-      13577
+      13339
     ],
     "Sections": [
       {
@@ -2450,7 +2419,7 @@
   },
   {
     "Stats": [
-      13627
+      13389
     ],
     "Sections": [
       {
@@ -2481,7 +2450,7 @@
   },
   {
     "Stats": [
-      13616
+      13378
     ],
     "Sections": [
       {
@@ -2512,7 +2481,7 @@
   },
   {
     "Stats": [
-      13617
+      13379
     ],
     "Sections": [
       {
@@ -2543,7 +2512,7 @@
   },
   {
     "Stats": [
-      13618
+      13380
     ],
     "Sections": [
       {
@@ -2574,7 +2543,7 @@
   },
   {
     "Stats": [
-      13583
+      13345
     ],
     "Sections": [
       {
@@ -2605,7 +2574,7 @@
   },
   {
     "Stats": [
-      13624
+      13386
     ],
     "Sections": [
       {
@@ -2636,7 +2605,7 @@
   },
   {
     "Stats": [
-      13587
+      13349
     ],
     "Sections": [
       {
@@ -2667,7 +2636,7 @@
   },
   {
     "Stats": [
-      13585
+      13347
     ],
     "Sections": [
       {
@@ -2698,7 +2667,7 @@
   },
   {
     "Stats": [
-      13612
+      13374
     ],
     "Sections": [
       {
@@ -2729,7 +2698,7 @@
   },
   {
     "Stats": [
-      13613
+      13375
     ],
     "Sections": [
       {
@@ -2760,7 +2729,7 @@
   },
   {
     "Stats": [
-      13614
+      13376
     ],
     "Sections": [
       {
@@ -2791,7 +2760,7 @@
   },
   {
     "Stats": [
-      13615
+      13377
     ],
     "Sections": [
       {
@@ -2822,7 +2791,7 @@
   },
   {
     "Stats": [
-      13573
+      13335
     ],
     "Sections": [
       {
@@ -2853,7 +2822,7 @@
   },
   {
     "Stats": [
-      13595
+      13357
     ],
     "Sections": [
       {
@@ -2884,7 +2853,7 @@
   },
   {
     "Stats": [
-      13599
+      13361
     ],
     "Sections": [
       {
@@ -2915,7 +2884,7 @@
   },
   {
     "Stats": [
-      13593
+      13355
     ],
     "Sections": [
       {
@@ -2946,7 +2915,7 @@
   },
   {
     "Stats": [
-      8464
+      8361
     ],
     "Sections": [
       {
@@ -2977,7 +2946,7 @@
   },
   {
     "Stats": [
-      13569
+      13331
     ],
     "Sections": [
       {
@@ -3008,7 +2977,7 @@
   },
   {
     "Stats": [
-      13601
+      13363
     ],
     "Sections": [
       {
@@ -3039,7 +3008,7 @@
   },
   {
     "Stats": [
-      13571
+      13333
     ],
     "Sections": [
       {
@@ -3070,7 +3039,7 @@
   },
   {
     "Stats": [
-      13568
+      13330
     ],
     "Sections": [
       {
@@ -3101,7 +3070,7 @@
   },
   {
     "Stats": [
-      13594
+      13356
     ],
     "Sections": [
       {
@@ -3132,7 +3101,7 @@
   },
   {
     "Stats": [
-      13596
+      13358
     ],
     "Sections": [
       {
@@ -3163,7 +3132,7 @@
   },
   {
     "Stats": [
-      13608
+      13370
     ],
     "Sections": [
       {
@@ -3194,7 +3163,7 @@
   },
   {
     "Stats": [
-      2131
+      2114
     ],
     "Sections": [
       {
@@ -3213,7 +3182,7 @@
   },
   {
     "Stats": [
-      13567
+      13329
     ],
     "Sections": [
       {
@@ -3244,7 +3213,7 @@
   },
   {
     "Stats": [
-      13575
+      13337
     ],
     "Sections": [
       {
@@ -3275,7 +3244,7 @@
   },
   {
     "Stats": [
-      13592
+      13354
     ],
     "Sections": [
       {
@@ -3306,7 +3275,7 @@
   },
   {
     "Stats": [
-      13602
+      13364
     ],
     "Sections": [
       {
@@ -3337,7 +3306,7 @@
   },
   {
     "Stats": [
-      13570
+      13332
     ],
     "Sections": [
       {
@@ -3368,7 +3337,7 @@
   },
   {
     "Stats": [
-      13606
+      13368
     ],
     "Sections": [
       {
@@ -3399,7 +3368,7 @@
   },
   {
     "Stats": [
-      13598
+      13360
     ],
     "Sections": [
       {
@@ -3430,7 +3399,7 @@
   },
   {
     "Stats": [
-      13566
+      13328
     ],
     "Sections": [
       {
@@ -3461,7 +3430,7 @@
   },
   {
     "Stats": [
-      13600
+      13362
     ],
     "Sections": [
       {
@@ -3492,7 +3461,7 @@
   },
   {
     "Stats": [
-      13603
+      13365
     ],
     "Sections": [
       {
@@ -3523,7 +3492,7 @@
   },
   {
     "Stats": [
-      13604
+      13366
     ],
     "Sections": [
       {
@@ -3554,7 +3523,7 @@
   },
   {
     "Stats": [
-      13605
+      13367
     ],
     "Sections": [
       {
@@ -3585,7 +3554,7 @@
   },
   {
     "Stats": [
-      13572
+      13334
     ],
     "Sections": [
       {
@@ -3616,7 +3585,7 @@
   },
   {
     "Stats": [
-      13597
+      13359
     ],
     "Sections": [
       {
@@ -3647,7 +3616,7 @@
   },
   {
     "Stats": [
-      13576
+      13338
     ],
     "Sections": [
       {
@@ -3678,7 +3647,7 @@
   },
   {
     "Stats": [
-      13574
+      13336
     ],
     "Sections": [
       {
@@ -3709,7 +3678,7 @@
   },
   {
     "Stats": [
-      13588
+      13350
     ],
     "Sections": [
       {
@@ -3740,7 +3709,7 @@
   },
   {
     "Stats": [
-      13589
+      13351
     ],
     "Sections": [
       {
@@ -3771,7 +3740,7 @@
   },
   {
     "Stats": [
-      13590
+      13352
     ],
     "Sections": [
       {
@@ -3802,7 +3771,7 @@
   },
   {
     "Stats": [
-      13591
+      13353
     ],
     "Sections": [
       {
@@ -3833,7 +3802,7 @@
   },
   {
     "Stats": [
-      22331
+      22080
     ],
     "Sections": [
       {
@@ -3852,7 +3821,7 @@
   },
   {
     "Stats": [
-      22332
+      22081
     ],
     "Sections": [
       {
@@ -3871,7 +3840,7 @@
   },
   {
     "Stats": [
-      22330
+      22079
     ],
     "Sections": [
       {
@@ -3890,7 +3859,7 @@
   },
   {
     "Stats": [
-      13556
+      13318
     ],
     "Sections": [
       {
@@ -3921,7 +3890,7 @@
   },
   {
     "Stats": [
-      13558
+      13320
     ],
     "Sections": [
       {
@@ -3934,7 +3903,7 @@
         "StatConversionTypes": [
           "NoFunction"
         ],
-        "String": "<enchanted>{{{0}% increased Quantity of [ContainsExpedition|Expedition] [Logbook|Logbooks] dropped by [Runic] Monsters}}"
+        "String": "<enchanted>{{{0}% increased Quantity of [Logbook|Expedition Logbooks] dropped by [Runic] Monsters}}"
       },
       {
         "StatRanges": [
@@ -3946,13 +3915,13 @@
         "StatConversionTypes": [
           "NoFunction"
         ],
-        "String": "<enchanted>{{{0}% reduced Quantity of [ContainsExpedition|Expedition] [Logbook|Logbooks] dropped by [Runic] Monsters}}"
+        "String": "<enchanted>{{{0}% reduced Quantity of [Logbook|Expedition Logbooks] dropped by [Runic] Monsters}}"
       }
     ]
   },
   {
     "Stats": [
-      8464
+      8361
     ],
     "Sections": [
       {
@@ -3971,7 +3940,7 @@
   },
   {
     "Stats": [
-      26886
+      26757
     ],
     "Sections": [
       {
@@ -3982,72 +3951,15 @@
           }
         ],
         "StatConversionTypes": [
-          "NoFunction"
+          "TimesTwenty"
         ],
-        "String": "<enchanted>{{Contains an [AzmeriSpirit|Azmeri Spirit]}}"
+        "String": "<enchanted>{{Monsters have {0}% increased [MonsterEffectiveness|Effectiveness]}}"
       }
     ]
   },
   {
     "Stats": [
-      26884
-    ],
-    "Sections": [
-      {
-        "StatRanges": [
-          {
-            "Item1": 1,
-            "Item2": 2147483647
-          }
-        ],
-        "StatConversionTypes": [
-          "NoFunction"
-        ],
-        "String": "<enchanted>{{Monsters have 20% increased [MonsterEffectiveness|Effectiveness]}}"
-      }
-    ]
-  },
-  {
-    "Stats": [
-      26960
-    ],
-    "Sections": [
-      {
-        "StatRanges": [
-          {
-            "Item1": 1,
-            "Item2": 2147483647
-          }
-        ],
-        "StatConversionTypes": [
-          "NoFunction"
-        ],
-        "String": "<enchanted>{{Blessed by Kaom}}"
-      }
-    ]
-  },
-  {
-    "Stats": [
-      26885
-    ],
-    "Sections": [
-      {
-        "StatRanges": [
-          {
-            "Item1": 1,
-            "Item2": 2147483647
-          }
-        ],
-        "StatConversionTypes": [
-          "NoFunction"
-        ],
-        "String": "<enchanted>{{Adds a random runeshape to all monsters}}"
-      }
-    ]
-  },
-  {
-    "Stats": [
-      13644
+      13405
     ],
     "Sections": [
       {
@@ -4066,7 +3978,7 @@
   },
   {
     "Stats": [
-      16591
+      16346
     ],
     "Sections": [
       {
@@ -4085,7 +3997,7 @@
   },
   {
     "Stats": [
-      1029
+      1020
     ],
     "Sections": [
       {
@@ -4116,7 +4028,7 @@
   },
   {
     "Stats": [
-      1031
+      1022
     ],
     "Sections": [
       {
@@ -4135,7 +4047,7 @@
   },
   {
     "Stats": [
-      22508
+      22258
     ],
     "Sections": [
       {
@@ -4154,7 +4066,7 @@
   },
   {
     "Stats": [
-      19879
+      19591
     ],
     "Sections": [
       {
@@ -4185,7 +4097,7 @@
   },
   {
     "Stats": [
-      19877
+      19589
     ],
     "Sections": [
       {
@@ -4216,7 +4128,7 @@
   },
   {
     "Stats": [
-      1030
+      1021
     ],
     "Sections": [
       {
@@ -4235,7 +4147,7 @@
   },
   {
     "Stats": [
-      24372
+      24147
     ],
     "Sections": [
       {
@@ -4292,6 +4204,633 @@
           "Negate"
         ],
         "String": "<enchanted>{{Monsters grant {0}% reduced Experience}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27177
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneAdaptive>> [AdaptiveRune|Adaptive Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27178
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneArcane>> [ArcaneRune|Arcane Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27175
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneBloodletting>> [BloodlettingRune|Bloodletting Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27196
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneBond>> [BondRune|Bond Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27189
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneCelestial>> [CelestialRune|Celestial Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27171
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneCold>> [ColdRune|Cold Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27182
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneCyclonic>> [CyclonicRune|Cyclonic Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27199
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneDeath>> [DeathRune|Death Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27194
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneEarth>> [EarthRune|Earth Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27180
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneElectrocuting>> [ElectrocutingRune|Electrocuting Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27170
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneFire>> [FireRune|Fire Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27187
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneGasp>> [GaspRune|Volcanic Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27195
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneLife>> [LifeRune|Life Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27172
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneLightning>> [LightningRune|Lightning Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27174
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneMomentum>> [MomentumRune|Momentum Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27188
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneMoon>> [MoonRune|Moon Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27200
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneOath>> [OathRune|Oath Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27190
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneOpulent>> [OpulentRune|Opulent Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27202
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRunePower>> [PowerRune|Power Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27186
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRunePrismatic>> [PrismaticRune|Prismatic Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27181
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneProtective>> [ProtectiveRune|Protective Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27191
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneRage>> [RageRune|Rage Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27185
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneRebirth>> [RebirthRune|Rebirth Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27193
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneSky>> [SkyRune|Sky Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27198
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneSoul>> [SoulRune|Soul Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27176
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneStone>> [StoneRune|Stone Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27173
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneTempest>> [TempestRune|Tempest Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27184
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneTidal>> [TidalRune|Tidal Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27201
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneTime>> [TimeRune|Time Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27179
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneToxic>> [ToxicRune|Toxic Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27183
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneVision>> [VisionRune|Vision Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27197
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneWard>> [WardRune|Ward Rune]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      27192
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<<ExpedRuneWisdom>> [WisdomRune|Wisdom Rune]"
       }
     ]
   }
